@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 356 356" role="img" aria-label="Cattlemen’s Friend gold CF bull monogram">
+  <circle cx="178" cy="178" r="176" fill="#064332"/>
+  <g fill="#f7cc75">
+    <!-- Left swept horn: separated from the angular C by the small diagonal break. -->
+    <path d="M78 55 C51 84 42 112 60 132 C65 138 73 142 81 144 L115 109 C89 111 69 106 65 88 C63 78 68 64 78 55Z"/>
+    <!-- The C forms the left half of the bull's face and ear. -->
+    <path d="M172 149 H136 Q124 149 124 161 V181 Q124 194 137 194 H172 V237 H144 Q131 237 124 249 L93 193 Q77 189 65 178 L115 124 Q127 111 140 110 H160 Q172 110 172 114 Z"/>
+    <!-- The F forms the right half; the sweeping horn is part of its top stroke. -->
+    <path d="M182 114 Q202 108 215 110 Q226 111 236 115 C268 115 290 101 279 55 C304 83 313 112 293 132 Q281 144 262 147 H212 V162 H256 L272 173 L256 184 H212 V237 H182 Z"/>
+    <!-- Separate nose with the same angled nostrils as the selected mark. -->
+    <path fill-rule="evenodd" d="M150 245 H202 Q226 245 227 272 Q228 301 205 301 H150 Q124 301 125 274 Q125 245 150 245 Z M142 261 Q142 281 153 282 Q165 282 160 273 Q155 267 142 261 Z M210 261 Q197 266 192 274 Q188 283 199 282 Q211 280 210 261Z"/>
+  </g>
+</svg>
